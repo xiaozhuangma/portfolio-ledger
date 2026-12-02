@@ -1,0 +1,76 @@
+name: Daily Portfolio NAV Sync & GitHub Pages Deploy
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # Mon-Fri 09:05 CST (01:05 UTC) - overnight QDII & US market close sync
+    - cron: '5 1 * * 1-5'
+    # Mon-Fri 15:05 CST (07:05 UTC) - A-share close intraday estimate sync
+    - cron: '5 7 * * 1-5'
+    # Mon-Fri 21:30 CST (13:30 UTC) - official domestic fund NAV & daily snapshot
+    - cron: '30 13 * * 1-5'
+    # Mon-Fri 22:45 CST (14:45 UTC) - late-published fund NAV confirmation
+    - cron: '45 14 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: portfolio-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh market quotes, fund NAVs, benchmarks & daily snapshot
+        if: github.event_name != 'push'
+        run: python3 scripts/daily_update.py --snapshot
+
+      - name: Commit updated portfolio-data.js, benchmarks & daily backup
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "Portfolio Ledger Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/portfolio-data.js data/benchmarks-data.js data/backups/
+          if git diff --cached --quiet; then
+            echo "No portfolio data changes to commit."
+          else
+            DATE_CST="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M CST')"
+            git commit -m "chore: auto-sync portfolio NAV & snapshot (${DATE_CST})"
+            git push
+          fi
+
+      - name: Stage static site for GitHub Pages
+        run: |
+          mkdir -p _site/assets _site/data
+          cp index.html _site/
+          cp assets/styles.css assets/app.js _site/assets/
+          cp data/portfolio-data.js _site/data/
+          [ -f data/benchmarks-data.js ] && cp data/benchmarks-data.js _site/data/ || true
+          printf "User-agent: *\nDisallow: /\n" > _site/robots.txt
+          touch _site/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

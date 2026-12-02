@@ -1,0 +1,8 @@
+# Local secrets, runtime state, and Python bytecode
+data/.auth.json
+data/.scheduler.json
+data/logs/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
