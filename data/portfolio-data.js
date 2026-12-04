@@ -2,24 +2,24 @@
  * ============================================================
  *  个人投资仓位数据文件 (Portfolio Data Source v3)
  * ============================================================
- *  最后同步时间：2026-12-04 23:49:14 (UTC+8)
+ *  最后同步时间：2026-12-05 05:35:45 (UTC+8)
  *  说明：此文件同时供服务端自动持久化与离线 file:// 双击打开使用。
  * ============================================================
  */
 
 window.PORTFOLIO_DATA = {
   "version": 3,
-  "updatedAt": "2026-12-04T23:49:14+08:00",
+  "updatedAt": "2026-12-05T05:35:45+08:00",
   "inceptionDate": "2026-10-21",
   "market": {
     "fxHkdToCny": 0.8503,
     "prevFxHkdToCny": 0.8499,
     "initialFxHkdToCny": 0.8505,
-    "fxUsdToCny": 6.6638,
+    "fxUsdToCny": 6.664,
     "fxChangePct": 0.05,
-    "fxUpdatedAt": "2026-12-04 23:48:43",
+    "fxUpdatedAt": "2026-12-05 05:35:39",
     "autoSyncEnabled": true,
-    "lastSyncAt": "2026-12-04T23:49:14+08:00",
+    "lastSyncAt": "2026-12-05T05:35:45+08:00",
     "syncMode": "estimate",
     "priceNote": "支持每日定时同步官方净值、港股实时价格与汇率，也可手动微调",
     "syncStatus": "ok"
@@ -68,8 +68,8 @@ window.PORTFOLIO_DATA = {
       "estTime": "",
       "quoteDate": "2026-12-04",
       "priceSource": "official",
-      "dayChangePct": 0.01,
-      "dayPnlCny": 0.52,
+      "dayChangePct": 0.0,
+      "dayPnlCny": 0.0,
       "sharesCalibratedAt": "2026-11-25",
       "sharesCalibrationNote": "11/20存量 + 11/22在途按11/23净值(1.0152)及0.03%费率结转 +2215.65份"
     },
@@ -99,8 +99,8 @@ window.PORTFOLIO_DATA = {
       "estTime": "",
       "quoteDate": "2026-12-04",
       "priceSource": "official",
-      "dayChangePct": -1.27,
-      "dayPnlCny": -45.1,
+      "dayChangePct": 0.0,
+      "dayPnlCny": 0.0,
       "sharesCalibratedAt": "2026-11-25",
       "sharesCalibrationNote": "11/20存量 + 11/22在途按11/23净值(1.643)及0.12%费率结转 +911.87份"
     },
@@ -130,8 +130,8 @@ window.PORTFOLIO_DATA = {
       "estTime": "",
       "quoteDate": "2026-12-04",
       "priceSource": "official",
-      "dayChangePct": -0.33,
-      "dayPnlCny": -7.1,
+      "dayChangePct": 0.0,
+      "dayPnlCny": 0.0,
       "sharesCalibratedAt": "2026-11-25",
       "sharesCalibrationNote": "11/20存量 + 11/22在途按11/23净值(2.5573)及0.07%费率结转 +498.22份"
     },
@@ -161,8 +161,8 @@ window.PORTFOLIO_DATA = {
       "estTime": "",
       "quoteDate": "2026-12-04",
       "priceSource": "official",
-      "dayChangePct": 0.32,
-      "dayPnlCny": 5.74,
+      "dayChangePct": 0.0,
+      "dayPnlCny": 0.0,
       "sharesCalibratedAt": "2026-11-25",
       "sharesCalibrationNote": "11/20存量 + 11/22在途按11/23净值(1.7115)及0.1%费率结转 +434.95份"
     },
@@ -222,8 +222,8 @@ window.PORTFOLIO_DATA = {
       "estTime": "",
       "quoteDate": "2026-12-04",
       "priceSource": "official",
-      "dayChangePct": -1.57,
-      "dayPnlCny": -14.89,
+      "dayChangePct": 0.0,
+      "dayPnlCny": 0.0,
       "sharesCalibratedAt": "2026-11-25",
       "sharesCalibrationNote": "11/20存量 + 11/22在途按11/23净值(1.0006)及0.12%费率结转 +374.33份"
     },
@@ -243,18 +243,18 @@ window.PORTFOLIO_DATA = {
       "nav": 2.1271,
       "prevNav": 2.11,
       "navDate": "2026-12-03",
-      "marketValue": 201.73,
+      "marketValue": 201.71,
       "principal": 200,
       "inTransit": 0,
       "dcaStatus": "定投中",
       "officialChangePct": 0.81,
-      "estNav": 2.0756,
-      "estPct": -2.42,
-      "estTime": "2026-12-04 10:48:59",
+      "estNav": 2.0754,
+      "estPct": -2.43,
+      "estTime": "2026-12-04 16:35:30",
       "quoteDate": "2026-12-04",
       "priceSource": "estimate",
-      "dayChangePct": -2.42,
-      "dayPnlCny": -5.01,
+      "dayChangePct": -2.43,
+      "dayPnlCny": -5.02,
       "sharesCalibratedAt": "2026-11-25",
       "sharesCalibrationNote": "按11/20官方净值校准存量份额"
     },
@@ -279,12 +279,12 @@ window.PORTFOLIO_DATA = {
       "inTransit": 0,
       "dcaStatus": "已停",
       "officialChangePct": 0.81,
-      "estNav": 2.0659,
-      "estPct": -2.42,
-      "estTime": "2026-12-04 10:48:59",
+      "estNav": 2.0657,
+      "estPct": -2.43,
+      "estTime": "2026-12-04 16:35:30",
       "quoteDate": "2026-12-04",
       "priceSource": "estimate",
-      "dayChangePct": -2.42,
+      "dayChangePct": -2.43,
       "dayPnlCny": -1.95,
       "sharesCalibratedAt": "2026-11-25",
       "sharesCalibrationNote": "按11/20官方净值校准存量份额"
@@ -494,6 +494,22 @@ window.PORTFOLIO_DATA = {
       "hsbcValueCny": 60135.3,
       "dayPnlCny": -1516.16,
       "dayReturnPct": -1.565,
+      "fxHkdToCny": 0.8503,
+      "source": "auto",
+      "note": "自动同步 (盘中实时估值) · 百度 61.8 HKD · 汇率 0.8503",
+      "netCashFlowCny": 0.0,
+      "unitNav": 0.879003
+    },
+    {
+      "date": "2026-12-05",
+      "totalValueCny": 95376.34,
+      "totalPrincipalCny": 101150.58,
+      "inTransitCny": 0.0,
+      "alipayValueCny": 35241.04,
+      "alipayPrincipalCny": 35175.15,
+      "hsbcValueCny": 60135.3,
+      "dayPnlCny": -0.02,
+      "dayReturnPct": -0.0,
       "fxHkdToCny": 0.8503,
       "source": "auto",
       "note": "自动同步 (盘中实时估值) · 百度 61.8 HKD · 汇率 0.8503",
