@@ -2,24 +2,24 @@
  * ============================================================
  *  个人投资仓位数据文件 (Portfolio Data Source v3)
  * ============================================================
- *  最后同步时间：2026-12-04 16:21:30 (UTC+8)
+ *  最后同步时间：2026-12-04 16:41:19 (UTC+8)
  *  说明：此文件同时供服务端自动持久化与离线 file:// 双击打开使用。
  * ============================================================
  */
 
 window.PORTFOLIO_DATA = {
   "version": 3,
-  "updatedAt": "2026-12-04T16:21:30+08:00",
+  "updatedAt": "2026-12-04T16:41:19+08:00",
   "inceptionDate": "2026-10-21",
   "market": {
     "fxHkdToCny": 0.851,
     "prevFxHkdToCny": 0.8499,
     "initialFxHkdToCny": 0.8505,
-    "fxUsdToCny": 6.6698,
+    "fxUsdToCny": 6.6687,
     "fxChangePct": 0.13,
-    "fxUpdatedAt": "2026-12-04 16:20:54",
+    "fxUpdatedAt": "2026-12-04 16:40:56",
     "autoSyncEnabled": true,
-    "lastSyncAt": "2026-12-04T16:21:30+08:00",
+    "lastSyncAt": "2026-12-04T16:41:19+08:00",
     "syncMode": "estimate",
     "priceNote": "支持每日定时同步官方净值、港股实时价格与汇率，也可手动微调",
     "syncStatus": "ok"
@@ -300,14 +300,14 @@ window.PORTFOLIO_DATA = {
       "shares": 550,
       "avgCost": 74.368,
       "avgFxCost": 0.8505,
-      "price": 62.3,
+      "price": 61.8,
       "prevClose": 64.25,
       "dcaStatus": "-",
-      "dayChangePct": -3.04,
+      "dayChangePct": -3.81,
       "quoteDate": "2026-12-04",
-      "quoteTime": "2026-12-04 16:06:14",
+      "quoteTime": "2026-12-04 16:08:18",
       "priceSource": "live",
-      "dayPnlCny": -873.83
+      "dayPnlCny": -1107.85
     },
     {
       "id": "hsbc-2",
@@ -486,19 +486,19 @@ window.PORTFOLIO_DATA = {
     },
     {
       "date": "2026-12-04",
-      "totalValueCny": 95663.48,
+      "totalValueCny": 95429.45,
       "totalPrincipalCny": 101150.58,
       "inTransitCny": 0.0,
       "alipayValueCny": 35244.65,
       "alipayPrincipalCny": 35175.15,
-      "hsbcValueCny": 60418.83,
-      "dayPnlCny": -1229.04,
-      "dayReturnPct": -1.268,
+      "hsbcValueCny": 60184.8,
+      "dayPnlCny": -1463.07,
+      "dayReturnPct": -1.51,
       "fxHkdToCny": 0.851,
       "source": "auto",
-      "note": "自动同步 (盘中实时估值) · 百度 62.3 HKD · 汇率 0.8510",
+      "note": "自动同步 (盘中实时估值) · 百度 61.8 HKD · 汇率 0.8510",
       "netCashFlowCny": 0.0,
-      "unitNav": 0.881649
+      "unitNav": 0.879492
     }
   ],
   "logs": [
