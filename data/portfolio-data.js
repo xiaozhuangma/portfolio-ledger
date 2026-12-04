@@ -2,14 +2,14 @@
  * ============================================================
  *  个人投资仓位数据文件 (Portfolio Data Source v3)
  * ============================================================
- *  最后同步时间：2026-12-05 05:35:45 (UTC+8)
+ *  最后同步时间：2026-12-05 06:10:10 (UTC+8)
  *  说明：此文件同时供服务端自动持久化与离线 file:// 双击打开使用。
  * ============================================================
  */
 
 window.PORTFOLIO_DATA = {
   "version": 3,
-  "updatedAt": "2026-12-05T05:35:45+08:00",
+  "updatedAt": "2026-12-05T06:10:10+08:00",
   "inceptionDate": "2026-10-21",
   "market": {
     "fxHkdToCny": 0.8503,
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
     "initialFxHkdToCny": 0.8505,
     "fxUsdToCny": 6.664,
     "fxChangePct": 0.05,
-    "fxUpdatedAt": "2026-12-05 05:35:39",
+    "fxUpdatedAt": "2026-12-05 05:56:52",
     "autoSyncEnabled": true,
-    "lastSyncAt": "2026-12-05T05:35:45+08:00",
+    "lastSyncAt": "2026-12-05T06:10:10+08:00",
     "syncMode": "estimate",
     "priceNote": "支持每日定时同步官方净值、港股实时价格与汇率，也可手动微调",
     "syncStatus": "ok"
@@ -250,7 +250,7 @@ window.PORTFOLIO_DATA = {
       "officialChangePct": 0.81,
       "estNav": 2.0754,
       "estPct": -2.43,
-      "estTime": "2026-12-04 16:35:30",
+      "estTime": "2026-12-04 17:09:30",
       "quoteDate": "2026-12-04",
       "priceSource": "estimate",
       "dayChangePct": -2.43,
@@ -281,7 +281,7 @@ window.PORTFOLIO_DATA = {
       "officialChangePct": 0.81,
       "estNav": 2.0657,
       "estPct": -2.43,
-      "estTime": "2026-12-04 16:35:30",
+      "estTime": "2026-12-04 17:09:30",
       "quoteDate": "2026-12-04",
       "priceSource": "estimate",
       "dayChangePct": -2.43,
